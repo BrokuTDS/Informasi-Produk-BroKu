@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BroKu - Brownies Kurma</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* --- Variabel Warna & Font --- */
+:root {
+--bg-color: #f2efe7;
+--text-color: #4d2a13;
+--card-bg: #d8c8b4;
+--font-heading: 'Playfair Display', serif;
+--font-body: 'Open Sans', sans-serif;
+}
+
+/* --- Reset & Base Styles --- */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+background-color: #e5e0d8; /* Warna background luar untuk desktop */
+color: var(--text-color);
+font-family: var(--font-body);
+line-height: 1.6;
+}
+
+/* --- Container Utama --- /
+.container {
+max-width: 650px; / Menjaga proporsi desain asli */
+margin: 0 auto;
+background-color: var(--bg-color);
+box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+overflow: hidden;
+}
+
+/* --- Hero Section --- /
+.hero {
+position: relative;
+background-color: var(--text-color);
+/ Background gambar brownies */
+background-image: linear-gradient(rgba(77, 42, 19, 0.4), rgba(77, 42, 19, 0.7)), url('https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+background-size: cover;
+background-position: center;
+color: white;
+text-align: center;
+padding: 80px 30px 40px;
+border-top: 10px solid #361c0b;
+}
+
+.hero .logo-badge {
+position: absolute;
+top: 20px;
+right: 20px;
+width: 60px;
+height: 60px;
+background-color: rgba(77, 42, 19, 0.9);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-family: var(--font-heading);
+font-size: 24px;
+color: #d8c8b4;
+border: 1px solid #d8c8b4;
+}
+
+.hero-text {
+font-size: 1.05rem;
+font-weight: 600;
+text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+margin: 0 auto;
+max-width: 95%;
+}
+
+/* --- Konten Utama --- */
+.content {
+padding: 30px 25px;
+}
+
+section {
+margin-bottom: 35px;
+}
+
+h2 {
+font-family: var(--font-heading);
+font-size: 1.6rem;
+color: var(--text-color);
+margin-bottom: 15px;
+display: inline-block;
+border-bottom: 2px solid var(--text-color);
+padding-bottom: 2px;
+}
+
+p {
+font-size: 0.95rem;
+text-align: justify;
+margin-bottom: 15px;
+}
+
+.highlight {
+font-weight: bold;
+color: var(--text-color);
+}
+
+.price-tag {
+text-align: center;
+font-weight: bold;
+font-size: 1rem;
+margin-top: 15px;
+}
+
+/* --- Kartu Keunggulan --- */
+.features {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 15px;
+margin-top: 20px;
+}
+
+.feature-card {
+background-color: var(--card-bg);
+border-radius: 12px;
+padding: 20px 10px;
+text-align: center;
+}
+
+.feature-icon {
+background-color: var(--text-color);
+color: var(--bg-color);
+width: 45px;
+height: 45px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 0 auto 10px;
+font-size: 1.2rem;
+}
+
+.feature-card h3 {
+font-size: 0.95rem;
+margin-bottom: 8px;
+}
+
+.feature-card p {
+font-size: 0.8rem;
+text-align: center;
+margin: 0;
+line-height: 1.4;
+}
+
+/* --- Komposisi Produk --- */
+.tags {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+justify-content: center;
+margin-top: 15px;
+}
+
+.tag-item {
+background-color: var(--card-bg);
+color: var(--text-color);
+padding: 6px 18px;
+border-radius: 25px;
+font-weight: 700;
+font-size: 0.9rem;
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+/* --- Tombol CTA --- */
+.cta-wrapper {
+text-align: center;
+margin: 40px 0 20px;
+}
+
+.btn-wa {
+display: inline-block;
+background-color: var(--text-color);
+color: white;
+text-decoration: none;
+padding: 12px 35px;
+border-radius: 30px;
+font-weight: bold;
+font-size: 1.1rem;
+transition: 0.3s;
+}
+
+.btn-wa:hover {
+background-color: #361c0b;
+}
+
+/* --- Footer --- */
+footer {
+background-color: var(--text-color);
+color: #d8c8b4;
+padding: 30px 25px 15px;
+font-size: 0.85rem;
+position: relative;
+}
+
+.footer-content {
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.footer-left ul {
+list-style: none;
+}
+
+.footer-left li {
+margin-bottom: 8px;
+}
+
+.footer-center {
+font-family: var(--font-heading);
+font-size: 35px;
+text-align: center;
+}
+
+.footer-right h4 {
+margin-bottom: 10px;
+font-size: 0.95rem;
+color: white;
+}
+
+.footer-right p {
+margin-bottom: 5px;
+display: flex;
+align-items: center;
+gap: 10px;
+text-align: left;
+}
+
+.social-icons i {
+font-size: 1.1rem;
+width: 20px;
+text-align: center;
+}
+
+.copyright {
+margin-top: 25px;
+text-align: left;
+font-size: 0.8rem;
+}
+
+.footer-ornament {
+text-align: center;
+margin-top: 15px;
+color: #d8c8b4;
+opacity: 0.6;
+}
+
+/* --- Media Queries untuk Smartphone --- /
+@media (max-width: 550px) {
+.features {
+grid-template-columns: 1fr; / Kartu keunggulan menjadi 1 kolom ke bawah */
+}
+.footer-content {
+flex-direction: column;
+align-items: center;
+text-align: center;
+}
+.footer-right p {
+justify-content: center;
+}
+.copyright {
+text-align: center;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<header class="hero">
+<div class="logo-badge">ꓘB</div>
+<p class="hero-text">"Nikmati perpaduan sempurna tekstur fudgy yang lumer dengan kebaikan manis alami dari potongan kurma pilihan"</p>
+</header>
+
+<div class="content">
+
+<section>
+<h2>Tentang BroKu</h2>
+<p>
+<span class="highlight">BroKu (Brownies Kurma)</span> merupakan inovasi camilan sehat yang memadukan kelezatan brownies dengan manfaat bahan-bahan bernutrisi seperti <span class="highlight">kurma pilihan terbaik</span> sebagai pemanis alami pada brownies sehingga tidak khawatir dengan konsumsi gula berlebih, <span class="highlight">oatmeal</span> yang tinggi serat namun memiliki jumlah kalori yang lebih rendah sebagai pengganti tepung, serta penambahan <span class="highlight">coklat premium</span> untuk mendapatkan rasa yang lebih akurat.
+</p>
+<p class="price-tag">Ukuran: 10x10 cm (9 Potong) | Harga: Rp 20.000 / box.</p>
+</section>
+
+<section>
+<h2>Kenapa Memilih BroKu?</h2>
+<div class="features">
+<div class="feature-card">
+<div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+<h3>100% Manis Alami</h3>
+<p>Bebas gula pasir putih. Rasa manis legit sepenuhnya berasal dari kebaikan kurma pilihan yang kaya manfaat.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon"><i class="fa-solid fa-star"></i></div>
+<h3>Fudgy & Premium</h3>
+<p>Tekstur padat dan lumer di mulut dengan paduan cokelat hitam (dark chocolate) berkualitas tinggi.</p>
+</div>
+<div class="feature-card">
+<div class="feature-icon"><i class="fa-solid fa-heart"></i></div>
+<h3>Kaya Serat (Guilt-Free)</h3>
+<p>Diperkaya dengan oatmeal premium. Solusi cerdas untuk ngemil enak tanpa rasa bersalah.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Komposisi Produk BroKu</h2>
+<div class="tags">
+<div class="tag-item"><i class="fa-solid fa-circle-check"></i> Kurma</div>
+<div class="tag-item"><i class="fa-solid fa-circle-check"></i> Margarin</div>
+<div class="tag-item"><i class="fa-solid fa-circle-check"></i> Coklat Bubuk</div>
+<div class="tag-item"><i class="fa-solid fa-circle-check"></i> Minyak</div>
+<div class="tag-item"><i class="fa-solid fa-circle-check"></i> Telur</div>
+<div class="tag-item"><i class="fa-solid fa-circle-check"></i> Dark Coklat</div>
+<div class="tag-item"><i class="fa-solid fa-circle-check"></i> Oatmeal</div>
+</div>
+</section>
+
+<section>
+<h2>Perkembangan Produk BroKu</h2>
+<p>
+Produk ini sudah melalui beberapa fase perkembangan, yang dimana perubahan utama pada produk ini adalah <span class="highlight">komposisi produk</span> yang dibuat sedemikian rupa agar menjadi cemilan yang lebih sehat. Selain itu produk ini juga melakukan perubahan pada <span class="highlight">bentuk kemasan</span> sehingga BroKu kini hadir dengan kemasan box premium yang tertutup rapat, dirancang khusus untuk menjaga kesegaran brownies dan memperpanjang masa simpan di suhu ruang, sehingga aman dikirim ke seluruh kota.
+</p>
+</section>
+
+<div class="cta-wrapper">
+<a href="https://wa.me/6285374048882" class="btn-wa">Order Sekarang Via WhatsApp</a>
+</div>
+
+</div>
+
+<footer>
+<div class="footer-content">
+<div class="footer-left">
+<ul>
+<li>Kebijakan dan Privasi</li>
+<li>FAQ</li>
+<li>Pengiriman</li>
+</ul>
+</div>
+
+<div class="footer-center">
+ꓘB
+</div>
+
+<div class="footer-right">
+<h4>Hubungi kami:</h4>
+<p class="social-icons"><i class="fa-brands fa-whatsapp" style="color: #25D366;"></i> +62 853-7404-8882</p>
+<p class="social-icons"><i class="fa-solid fa-globe"></i> broku.tds1@gmail.com</p>
+<p class="social-icons">
+<i class="fa-brands fa-tiktok"></i>
+<i class="fa-brands fa-instagram" style="color: #E1306C; margin-right: 5px;"></i> @broku_tds
+</p>
+</div>
+</div>
+
+<div class="copyright">
+© 2026 Brownies Kurma - BroKu.
+</div>
+
+<div class="footer-ornament">
+◈ ─── ❖ ─── ◈
+</div>
+</footer>
+</div>
+
+</body>
+</html>
